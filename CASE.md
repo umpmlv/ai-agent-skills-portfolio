@@ -27,13 +27,11 @@ agent capabilities: trigger design, tool sequencing, output contracts,
 validation, and failure handling. The goal is not only to write prompts, but to
 make reusable AI components that can survive real inputs and be maintained.
 
-## Public repository wording
+## Public repository
 
-Public-safe examples are available in:
+Public-safe examples are available at:
 
-```text
-portfolio/ai-agent-skills/
-```
+https://github.com/umpmlv/ai-agent-skills-portfolio
 
 The examples are sanitized and do not contain client data, credentials, private
 repositories, or production exports.
@@ -45,4 +43,3 @@ agent workflow evaluation, Figma-to-production UI, а также доменны�
 KPI и бизнес-логики. В таких skills описываю trigger, порядок работы с tools,
 output contract, edge cases и validation. Публичные sanitized-примеры могу
 показать в репозитории и отдельно разобрать реализацию на интервью.
-
